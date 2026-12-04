@@ -14,7 +14,7 @@ interface ContainerApp {
 }
 
 class DefaultContainerApp : ContainerApp {
-    private val baseurl = "http://192.168.100.18/umyTI/"
+    private val baseurl = "http://192.168.1.61/umyTI/"
 
     private val okHttpClient: OkHttpClient by lazy {
         OkHttpClient.Builder()
