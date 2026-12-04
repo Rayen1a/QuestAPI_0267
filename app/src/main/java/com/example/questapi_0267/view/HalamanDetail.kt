@@ -166,6 +166,13 @@ private fun DetailSiswaCard(
             }
         }
 
+        OutlinedButton(
+            onClick = { onToggleDeleteConfirmation(!deleteConfirmationRequired) },
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(text = "Hapus")
+        }
+
 
         }
     }
