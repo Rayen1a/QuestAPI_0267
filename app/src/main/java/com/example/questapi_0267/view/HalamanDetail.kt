@@ -73,4 +73,22 @@ fun DetailSiswaScreen(
             }
         },
         modifier = modifier
-    )
+    ) { innerPadding ->
+        DetailBody(
+            statusUIDetail = viewModel.statusUIDetail,
+            onRetry = { viewModel.getSatuSiswa() },
+            onDelete = {
+                coroutineScope.launch {
+                    viewModel.hapusSatuSiswa()
+                    navigateBack()
+                }
+            },
+            deleteConfirmationRequired = deleteConfirmationRequired,
+            onToggleDeleteConfirmation = { deleteConfirmationRequired = it },
+            modifier = Modifier
+                .padding(innerPadding)
+                .verticalScroll(rememberScrollState())
+                .fillMaxSize()
+        )
+    }
+}
