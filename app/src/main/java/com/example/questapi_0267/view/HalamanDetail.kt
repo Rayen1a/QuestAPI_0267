@@ -46,4 +46,7 @@ fun DetailSiswaScreen(
     navigateBack: () -> Unit,
     modifier: Modifier = Modifier,
     viewModel: DetailViewModel = viewModel(factory = PenyediaViewModel.Factory)
-)
+) {
+    val coroutineScope = rememberCoroutineScope()
+    var deleteConfirmationRequired by rememberSaveable { mutableStateOf(false) }
+
