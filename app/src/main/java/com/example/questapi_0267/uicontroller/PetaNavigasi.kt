@@ -38,6 +38,9 @@ fun HostNavigasi(
                 onDetailClick = { id -> navController.navigate("${DestinasiDetail.route}/$id") }
             )
         }
+        composable(DestinasiEntry.route) {
+            HalamanEntry(navigateBack = { navController.popBackStack() })
+        }
 
         }
     }
