@@ -12,6 +12,8 @@ import com.example.questapi_0267.uicontroller.route.DestinasiDetail
 import com.example.questapi_0267.uicontroller.route.DestinasiEdit
 import com.example.questapi_0267.uicontroller.route.DestinasiEntry
 import com.example.questapi_0267.uicontroller.route.DestinasiHome
+import com.example.questapi_0267.view.DetailSiswaScreen
+import com.example.questapi_0267.view.EditSiswaScreen
 import com.example.questapi_0267.view.HalamanEntry
 import com.example.questapi_0267.view.HalamanHome
 
