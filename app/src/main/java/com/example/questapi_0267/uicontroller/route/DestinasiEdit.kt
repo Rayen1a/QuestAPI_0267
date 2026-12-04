@@ -3,5 +3,7 @@ package com.example.questapi_0267.uicontroller.route
 import com.example.questapi_0267.R
 
 object DestinasiEdit : DestinasiNavigasi {
+    override val route = "edit_siswa"
+    override val titleRes = R.string.edit_siswa
 
 }
