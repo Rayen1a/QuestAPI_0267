@@ -41,6 +41,15 @@ fun HostNavigasi(
         composable(DestinasiEntry.route) {
             HalamanEntry(navigateBack = { navController.popBackStack() })
         }
+        composable(
+            route = DestinasiDetail.routeWithArgs,
+            arguments = listOf(navArgument(DestinasiDetail.itemIdArg) { type = NavType.IntType })
+        ) {
+            DetailSiswaScreen(
+                navigateToEditItem = { id -> navController.navigate("${DestinasiEdit.route}/$id") },
+                navigateBack = { navController.popBackStack() }
+            )
+        }
 
         }
     }
