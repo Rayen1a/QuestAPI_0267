@@ -20,3 +20,6 @@ interface ServiceApiSiswa {
     @POST("editTM.php")
     suspend fun editSatuSiswa(@Query("id") id: Int, @Body dataSiswa: DataSiswa): Response<Void>
 
+    @POST("deleteTM.php")
+    suspend fun hapusSatuSiswa(@Query("id") id: Int): Response<Void>
+}
