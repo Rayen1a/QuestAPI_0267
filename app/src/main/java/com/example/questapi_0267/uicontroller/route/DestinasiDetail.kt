@@ -1,4 +1,6 @@
 package com.example.questapi_0267.uicontroller.route
 
+import com.example.questapi_0267.R
+
 object DestinasiDetail : DestinasiNavigasi {
 }
