@@ -3,6 +3,7 @@ package com.example.questapi_0267.uicontroller
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
@@ -27,10 +28,12 @@ fun HostNavigasi(
         modifier = modifier
     ) {
         composable(DestinasiHome.route) {
-            HalamanHome(navigateToItemEntry = { navController.navigate(DestinasiEntry.route) })
+            HalamanHome(
+                navigateToItemEntry = { navController.navigate(DestinasiEntry.route) },
+                onDetailClick = { id -> navController.navigate("${DestinasiDetail.route}/$id") }
+            )
         }
-        composable(DestinasiEntry.route) {
-            HalamanEntry(navigateBack = { navController.popBackStack() })
+
         }
     }
 }
