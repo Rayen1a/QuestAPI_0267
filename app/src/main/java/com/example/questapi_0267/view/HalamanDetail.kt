@@ -92,3 +92,12 @@ fun DetailSiswaScreen(
         )
     }
 }
+@Composable
+private fun DetailBody(
+    statusUIDetail: StatusUIDetail,
+    onRetry: () -> Unit,
+    onDelete: () -> Unit,
+    deleteConfirmationRequired: Boolean,
+    onToggleDeleteConfirmation: (Boolean) -> Unit,
+    modifier: Modifier = Modifier
+)
